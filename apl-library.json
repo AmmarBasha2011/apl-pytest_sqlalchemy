@@ -1,0 +1,20 @@
+{
+  "name": "pytest_sqlalchemy",
+  "package": "pytest-sqlalchemy",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_sqlalchemy للغة APL",
+  "description": "مكتبة pytest_sqlalchemy للغة APL. كلمات عربية للغة APL تلف حزمة pytest_sqlalchemy.",
+  "entry": "pytest_sqlalchemy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-sqlalchemy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_sqlalchemy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_sqlalchemy"
+}
